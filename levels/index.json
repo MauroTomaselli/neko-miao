@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "menuMusic": {
+    "id": "menu",
+    "scale": "yo",
+    "tempo": 80,
+    "root": 60,
+    "wave": "sine",
+    "seed": 3,
+    "density": 0.25
+  },
+  "groups": [
+    {
+      "id": "village",
+      "name": {
+        "it": "Villaggio di campagna",
+        "en": "Country village"
+      },
+      "theme": {
+        "time": "day",
+        "place": "country"
+      },
+      "music": {
+        "id": "village",
+        "scale": "yo",
+        "tempo": 92,
+        "root": 62,
+        "wave": "triangle",
+        "seed": 11,
+        "density": 0.3
+      }
+    },
+    {
+      "id": "sunset",
+      "name": {
+        "it": "Città al tramonto",
+        "en": "Sunset town"
+      },
+      "theme": {
+        "time": "sunset",
+        "place": "city"
+      },
+      "music": {
+        "id": "sunset",
+        "scale": "hirajoshi",
+        "tempo": 84,
+        "root": 60,
+        "wave": "triangle",
+        "seed": 23,
+        "density": 0.28
+      }
+    },
+    {
+      "id": "neon",
+      "name": {
+        "it": "Metropoli di notte",
+        "en": "Neon night city"
+      },
+      "theme": {
+        "time": "night",
+        "place": "city"
+      },
+      "music": {
+        "id": "neon",
+        "scale": "insen",
+        "tempo": 104,
+        "root": 57,
+        "wave": "square",
+        "seed": 37,
+        "density": 0.35,
+        "drum": true
+      }
+    },
+    {
+      "id": "moon",
+      "name": {
+        "it": "Campagna sotto la luna",
+        "en": "Moonlit countryside"
+      },
+      "theme": {
+        "time": "night",
+        "place": "country"
+      },
+      "music": {
+        "id": "moon",
+        "scale": "insen",
+        "tempo": 76,
+        "root": 59,
+        "wave": "sine",
+        "seed": 51,
+        "density": 0.25
+      }
+    }
+  ],
+  "levels": [
+    {
+      "id": "1-1",
+      "file": "1-1.json",
+      "group": "village",
+      "type": "platform",
+      "label": "1-1",
+      "name": {
+        "it": "Primi passi",
+        "en": "First steps"
+      }
+    },
+    {
+      "id": "1-2",
+      "file": "1-2.json",
+      "group": "village",
+      "type": "platform",
+      "label": "1-2",
+      "name": {
+        "it": "Tegole al sole",
+        "en": "Sunny tiles"
+      }
+    },
+    {
+      "id": "1-3",
+      "file": "1-3.json",
+      "group": "village",
+      "type": "platform",
+      "label": "1-3",
+      "name": {
+        "it": "Il ponte dei ciliegi",
+        "en": "Cherry bridge"
+      }
+    },
+    {
+      "id": "B1",
+      "file": "B1.json",
+      "group": "village",
+      "type": "bonus",
+      "name": {
+        "it": "Corsa sui tetti",
+        "en": "Rooftop dash"
+      }
+    },
+    {
+      "id": "2-1",
+      "file": "2-1.json",
+      "group": "sunset",
+      "type": "platform",
+      "label": "2-1",
+      "name": {
+        "it": "Strade arancioni",
+        "en": "Orange streets"
+      }
+    },
+    {
+      "id": "2-2",
+      "file": "2-2.json",
+      "group": "sunset",
+      "type": "platform",
+      "label": "2-2",
+      "name": {
+        "it": "Corvi sul tetto",
+        "en": "Crows on the roof"
+      }
+    },
+    {
+      "id": "2-3",
+      "file": "2-3.json",
+      "group": "sunset",
+      "type": "platform",
+      "label": "2-3",
+      "name": {
+        "it": "Lanterne accese",
+        "en": "Lanterns on"
+      }
+    },
+    {
+      "id": "B2",
+      "file": "B2.json",
+      "group": "sunset",
+      "type": "bonus",
+      "name": {
+        "it": "Volo al tramonto",
+        "en": "Sunset sprint"
+      }
+    },
+    {
+      "id": "3-1",
+      "file": "3-1.json",
+      "group": "neon",
+      "type": "platform",
+      "label": "3-1",
+      "name": {
+        "it": "Insegne al neon",
+        "en": "Neon signs"
+      }
+    },
+    {
+      "id": "3-2",
+      "file": "3-2.json",
+      "group": "neon",
+      "type": "platform",
+      "label": "3-2",
+      "name": {
+        "it": "Grattacieli",
+        "en": "Skyscrapers"
+      }
+    },
+    {
+      "id": "3-3",
+      "file": "3-3.json",
+      "group": "neon",
+      "type": "platform",
+      "label": "3-3",
+      "name": {
+        "it": "Mezzanotte",
+        "en": "Midnight"
+      }
+    },
+    {
+      "id": "B3",
+      "file": "B3.json",
+      "group": "neon",
+      "type": "bonus",
+      "name": {
+        "it": "Fulmine al neon",
+        "en": "Neon rush"
+      }
+    },
+    {
+      "id": "4-1",
+      "file": "4-1.json",
+      "group": "moon",
+      "type": "platform",
+      "label": "4-1",
+      "name": {
+        "it": "Lucciole",
+        "en": "Fireflies"
+      }
+    },
+    {
+      "id": "4-2",
+      "file": "4-2.json",
+      "group": "moon",
+      "type": "platform",
+      "label": "4-2",
+      "name": {
+        "it": "Il tempio sulla collina",
+        "en": "Hilltop temple"
+      }
+    },
+    {
+      "id": "4-3",
+      "file": "4-3.json",
+      "group": "moon",
+      "type": "platform",
+      "label": "4-3",
+      "name": {
+        "it": "Verso casa",
+        "en": "The way home"
+      }
+    },
+    {
+      "id": "B4",
+      "file": "B4.json",
+      "group": "moon",
+      "type": "bonus",
+      "name": {
+        "it": "Luna piena",
+        "en": "Full moon run"
+      }
+    }
+  ]
+}

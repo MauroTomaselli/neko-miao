@@ -1,0 +1,8 @@
+{
+  "provider": "local",
+  "firebase": {
+    "apiKey": "",
+    "projectId": "",
+    "collection": "scores"
+  }
+}

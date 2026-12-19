@@ -1,0 +1,7 @@
+{
+  "default": "it",
+  "languages": [
+    { "code": "it", "name": "Italiano" },
+    { "code": "en", "name": "English" }
+  ]
+}
